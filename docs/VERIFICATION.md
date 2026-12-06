@@ -12,7 +12,7 @@ Initial build, 6 December 2026. The build environment had Python 3.13, PostgreSQ
 | Demo event sequences through the real pipeline | `python -m app.simulate` and `--gridiron` | Football: 6 pushes (goal, goal, "Goal ruled out", red card, goal, full time); the duplicate retry sent nothing. American football: 5 pushes, including "Touchdown overturned" |
 | Android `:core` module (models, parser, display rules) | Compiled with Gradle's bundled `kotlin-compiler-embeddable` 2.0.21; run with JUnit 4.13.2 | **26 tests OK** |
 | Backend ↔ app contract | `scripts/export_contract_fixtures.py` writes real API responses; `ApiParserTest` parses them | Every endpoint the app uses parses, including the VAR-retracted goal and null statistics |
-| Android `:app` sources | Kotlin parser over all app sources | No syntax errors. Type checking needs the Android SDK and libraries (not available here) |
+| Android `:app` sources | Kotlin parser over all app sources | No syntax errors (the full compile ran in CI, below) |
 
 ### What the tests cover (Definition of Done)
 
@@ -23,15 +23,21 @@ Initial build, 6 December 2026. The build environment had Python 3.13, PostgreSQ
 - **Stale or missing data:** provider failure serves cached data marked stale with its timestamp; backoff and quota exhaustion serve stale data instead of calling; no cache gives "Unavailable" rather than an empty page; old live data is flagged; `null` statistics stay `null` end to end and render as "Unavailable"; device-side offline fallback.
 - **Demo coverage:** fixtures for all six sports, every status, and a scripted score update plus correction.
 
-## Not verified here (needs a normal developer machine or CI)
+## Verified in GitHub Actions (CI run 47650039452, commit 7e76177)
+
+The first push ran `.github/workflows/ci.yml` on GitHub's Ubuntu runners. Both jobs passed.
+
+| Job | Steps | Result |
+|---|---|---|
+| backend | `pip install -r requirements-dev.txt`; `pytest -rs` with FastAPI installed; store SQL against a PostgreSQL 16 service; both demo simulations | **68 passed** (the 63 above plus the 5 FastAPI HTTP tests: health/meta, scores with date/tz/live filter and bad input, every read endpoint, device registration + demo advance sending one push, webhook HMAC signature). All Postgres checks passed. Simulations matched. One warning, from the test-client library (Starlette deprecation), not from project code |
+| android | JDK 17, Gradle 8.11.1, AGP 8.7.3: `:core:test :app:testDebugUnitTest :app:assembleDebug` | **BUILD SUCCESSFUL**, with no Kotlin compiler warnings. The debug APK (11.9 MB) is uploaded as the `statsmatchfocus-debug-apk` artifact. `SportsRepositoryTest` (offline cache fallback against MockWebServer) passed |
+
+## Not verified yet
 
 | Item | Why | How to verify |
 |---|---|---|
-| `./gradlew :app:assembleDebug` (APK build) | No Android SDK or Google Maven access | Run locally or let `.github/workflows/ci.yml` run on push; it uploads the APK |
-| `:app` unit tests (`SportsRepositoryTest`: offline cache fallback) | Needs OkHttp/MockWebServer from Maven | `./gradlew :app:testDebugUnitTest` (also in CI) |
 | Instrumented `FollowPersistenceTest` (follows survive restart) | Needs an emulator or device | `./gradlew :app:connectedDebugAndroidTest` |
-| FastAPI HTTP tests (`tests/test_api.py`) | FastAPI not installable here | `pip install -r requirements-dev.txt && pytest` (also in CI) |
-| `PostgresStore` through psycopg | Driver not installable here (the SQL itself was verified with psql) | Run the backend with `DATABASE_URL` set |
+| `PostgresStore` through psycopg at runtime | Not exercised by the tests (the SQL itself was verified with psql, locally and in CI) | Run the backend with `DATABASE_URL` set and walk the demo |
 | UI flows: pick a date, Live now, open match, follow a team, restart and see it | Needs a device | Manual pass on an emulator (checklist below) |
 
 ## Real-world checks still pending
