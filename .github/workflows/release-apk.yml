@@ -1,10 +1,12 @@
 name: Release test APK
 
-# Push a tag like v1.0.0-demo to build a debug APK and publish it as a
-# GitHub release asset that can be downloaded straight to a phone.
+# Every push to the main development branch rebuilds the debug APK and
+# replaces the "test-build" pre-release, so the phone download link never
+# changes: releases/download/test-build/StatsMatchFocus.apk
 on:
   push:
-    tags: ["v*"]
+    branches: ["claude/statsmatchfocus-v1", "main"]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -25,11 +27,11 @@ jobs:
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk "StatsMatchFocus-${TAG}.apk"
+          cp android/app/build/outputs/apk/debug/app-debug.apk StatsMatchFocus.apk
           cat > notes.md <<'EOF'
-          Debug APK for testing on an Android phone (Android 8.0 or newer).
+          Debug APK for testing on an Android phone (Android 8.0 or newer). Rebuilt automatically from the latest commit.
 
           **Install:** open this page on your phone, tap the `.apk` file below, and allow your browser to install apps when Android asks.
 
@@ -37,5 +39,6 @@ jobs:
 
           Push notifications are not included in this build (no Firebase config). All data is fictional demo data.
           EOF
-          gh release create "$TAG" "StatsMatchFocus-${TAG}.apk" --prerelease \
-            --title "StatsMatchFocus ${TAG} (test build)" --notes-file notes.md
+          gh release delete test-build --cleanup-tag --yes || true
+          gh release create test-build StatsMatchFocus.apk --target "$SHA" --prerelease \
+            --title "StatsMatchFocus test build (${SHA:0:7})" --notes-file notes.md
