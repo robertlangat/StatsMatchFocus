@@ -1,0 +1,41 @@
+name: Release test APK
+
+# Push a tag like v1.0.0-demo to build a debug APK and publish it as a
+# GitHub release asset that can be downloaded straight to a phone.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK
+        working-directory: android
+        run: ./gradlew --no-daemon :app:assembleDebug
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk "StatsMatchFocus-${TAG}.apk"
+          cat > notes.md <<'EOF'
+          Debug APK for testing on an Android phone (Android 8.0 or newer).
+
+          **Install:** open this page on your phone, tap the `.apk` file below, and allow your browser to install apps when Android asks.
+
+          **Connect it to the backend:** start the backend on your computer with `uvicorn app.api:app --host 0.0.0.0 --port 8000` (see the README). Your phone must be on the same Wi-Fi. In the app, open **Settings → Server**, enter your computer's Wi-Fi IP address (for example `192.168.1.20`), and tap **Save and test**.
+
+          Push notifications are not included in this build (no Firebase config). All data is fictional demo data.
+          EOF
+          gh release create "$TAG" "StatsMatchFocus-${TAG}.apk" --prerelease \
+            --title "StatsMatchFocus ${TAG} (test build)" --notes-file notes.md
