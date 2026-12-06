@@ -24,6 +24,8 @@ data class UserSettings(
     val fcmToken: String? = null,
     val installId: String = "",
     val seenAlertKeys: List<String> = emptyList(),
+    /** Backend address chosen in Settings; null means the build default. */
+    val apiBaseUrl: String? = null,
 )
 
 private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
@@ -37,6 +39,7 @@ class SettingsStore(private val context: Context) {
         val token = stringPreferencesKey("fcm_token")
         val installId = stringPreferencesKey("install_id")
         val seenAlerts = stringPreferencesKey("seen_alert_keys")
+        val apiBase = stringPreferencesKey("api_base_url")
     }
 
     val settings: Flow<UserSettings> = context.dataStore.data.map { p ->
@@ -48,6 +51,7 @@ class SettingsStore(private val context: Context) {
             fcmToken = p[Keys.token],
             installId = p[Keys.installId].orEmpty(),
             seenAlertKeys = p[Keys.seenAlerts].orEmpty().split('\n').filter { it.isNotBlank() },
+            apiBaseUrl = p[Keys.apiBase]?.takeIf { it.isNotBlank() },
         )
     }
 
@@ -72,6 +76,10 @@ class SettingsStore(private val context: Context) {
     suspend fun markPermissionAsked() = context.dataStore.edit { it[Keys.permissionAsked] = true }
 
     suspend fun setFcmToken(token: String) = context.dataStore.edit { it[Keys.token] = token }
+
+    suspend fun setApiBaseUrl(url: String?) = context.dataStore.edit {
+        if (url.isNullOrBlank()) it.remove(Keys.apiBase) else it[Keys.apiBase] = url
+    }
 
     suspend fun setSeenAlertKeys(keys: List<String>) =
         context.dataStore.edit { it[Keys.seenAlerts] = keys.takeLast(300).joinToString("\n") }

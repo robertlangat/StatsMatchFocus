@@ -4,6 +4,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -18,7 +19,16 @@ class ApiException(val code: Int, message: String) : IOException(message)
  * live on the server; the app never sees them.
  */
 class ApiClient(baseUrl: String, private val client: OkHttpClient = defaultClient()) {
-    private val base: HttpUrl = baseUrl.toHttpUrl()
+    @Volatile private var base: HttpUrl = baseUrl.toHttpUrl()
+
+    val baseUrl: String get() = base.toString()
+
+    /** Points the app at another backend, e.g. a laptop on the same Wi-Fi. */
+    fun setBaseUrl(input: String): Boolean {
+        val parsed = normalize(input)?.toHttpUrlOrNull() ?: return false
+        base = parsed
+        return true
+    }
 
     fun url(path: String, query: Map<String, String?> = emptyMap()): HttpUrl {
         val builder = base.newBuilder()
@@ -47,6 +57,20 @@ class ApiClient(baseUrl: String, private val client: OkHttpClient = defaultClien
     }
 
     companion object {
+        /** "192.168.1.20" -> "http://192.168.1.20:8000/" (the backend's default port). */
+        fun normalize(input: String): String? {
+            var s = input.trim()
+            if (s.isEmpty()) return null
+            if (!s.startsWith("http://") && !s.startsWith("https://")) s = "http://$s"
+            val authority = s.substringAfter("://").substringBefore("/")
+            if (authority.isEmpty()) return null
+            if (s.startsWith("http://") && !authority.contains(":")) {
+                s = s.replaceFirst(authority, "$authority:8000")
+            }
+            if (!s.endsWith("/")) s += "/"
+            return s
+        }
+
         fun defaultClient(): OkHttpClient = OkHttpClient.Builder()
             .connectTimeout(8, TimeUnit.SECONDS)
             .readTimeout(15, TimeUnit.SECONDS)

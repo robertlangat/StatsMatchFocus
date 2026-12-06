@@ -16,7 +16,11 @@ import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
@@ -128,6 +132,38 @@ fun SettingsScreen() {
                         .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
                 }
             }, modifier = Modifier.padding(horizontal = 8.dp)) { Text("Notification categories in system settings") }
+
+            SectionHeader("Server")
+            var serverText by remember(settings.apiBaseUrl) { mutableStateOf(settings.apiBaseUrl ?: graph.api.baseUrl) }
+            var serverStatus by remember { mutableStateOf<String?>(null) }
+            Text("Address of the StatsMatchFocus backend. On a phone, use your computer's Wi-Fi address, for example 192.168.1.20 (port 8000 is added for you).",
+                Modifier.padding(horizontal = 16.dp), style = MaterialTheme.typography.bodySmall)
+            OutlinedTextField(
+                value = serverText,
+                onValueChange = { serverText = it },
+                label = { Text("Server address") },
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+            )
+            Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Button(onClick = {
+                    scope.launch {
+                        serverStatus = "Checking…"
+                        serverStatus = if (!graph.setServer(serverText)) {
+                            "That doesn't look like a valid address."
+                        } else {
+                            val result = graph.sports.meta()
+                            result.data?.let { meta = it; "Connected to ${graph.api.baseUrl} (${it.mode} mode)." }
+                                ?: "Saved ${graph.api.baseUrl}, but it can't be reached: ${result.error}"
+                        }
+                    }
+                }) { Text("Save and test") }
+                TextButton(onClick = {
+                    scope.launch { graph.setServer(""); serverText = graph.api.baseUrl; serverStatus = "Reset to ${graph.api.baseUrl}" }
+                }) { Text("Reset") }
+            }
+            serverStatus?.let { Text(it, Modifier.padding(horizontal = 16.dp, vertical = 4.dp), style = MaterialTheme.typography.bodySmall) }
 
             SectionHeader("About the data")
             val m = meta

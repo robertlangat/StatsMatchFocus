@@ -202,7 +202,8 @@ fun ScoresScreen(onOpenMatch: (String) -> Unit, onOpenCompetition: (String) -> U
             val page = state.page
             when {
                 state.loading && page == null -> Loading()
-                page == null && state.error != null -> ErrorState(state.error ?: "") { vm.refresh() }
+                page == null && state.error != null ->
+                    ErrorState("${state.error}. If the backend runs on your computer, set its address in Settings → Server.") { vm.refresh() }
                 else -> PullToRefreshBox(isRefreshing = state.refreshing, onRefresh = vm::refresh, modifier = Modifier.fillMaxSize()) {
                     ScoresList(state, onOpenMatch, onOpenCompetition, vm::toggleFollowCompetition) { vm.setLiveOnly(false) }
                 }

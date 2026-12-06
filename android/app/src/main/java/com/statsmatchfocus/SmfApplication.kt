@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runBlocking
 
 class SmfApplication : Application() {
     lateinit var graph: AppGraph
@@ -42,6 +43,23 @@ class AppGraph(private val app: Application) {
     val follows = FollowRepository(db.follows())
     val deviceSync = DeviceSync(api, settings)
     val notifier = AlertNotifier(app, settings, follows)
+
+    init {
+        // Apply a saved server address before the first screen loads.
+        runBlocking { settings.current().apiBaseUrl }?.let { api.setBaseUrl(it) }
+    }
+
+    /** Saves and applies a backend address; blank restores the build default. */
+    suspend fun setServer(input: String): Boolean {
+        if (input.isBlank()) {
+            api.setBaseUrl(BuildConfig.API_BASE_URL)
+            settings.setApiBaseUrl(null)
+            return true
+        }
+        if (!api.setBaseUrl(input)) return false
+        settings.setApiBaseUrl(api.baseUrl)
+        return true
+    }
 
     /** Push needs app/google-services.json at build time (see docs/FIREBASE.md). */
     val pushAvailable: Boolean
