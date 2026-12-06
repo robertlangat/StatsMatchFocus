@@ -1,0 +1,19 @@
+{
+ "query": "rovers",
+ "competitions": [],
+ "teams": [
+  {
+   "id": "demo-fb-nbr",
+   "sport": "football",
+   "name": "Northbridge Rovers",
+   "short_name": "NBR",
+   "country": "Demo Republic",
+   "competition_ids": [
+    "demo-fb-league",
+    "demo-fb-cup"
+   ],
+   "is_demo": true
+  }
+ ],
+ "players": []
+}

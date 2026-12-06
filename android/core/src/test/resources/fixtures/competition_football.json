@@ -1,0 +1,537 @@
+{
+ "competition": {
+  "id": "demo-fb-league",
+  "sport": "football",
+  "name": "Coastal Premier Division (Demo)",
+  "country": "Demo Republic",
+  "kind": "league",
+  "season": "2026/27",
+  "is_demo": true
+ },
+ "fixtures": [
+  {
+   "id": "demo-fb-ht-1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "break",
+   "status_text": "Break",
+   "status_detail": null,
+   "start_time": "2026-12-06T10:58:00Z",
+   "original_start_time": null,
+   "clock": "HT",
+   "period_label": "Half-time",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-ega",
+    "name": "Eastgate Athletic",
+    "short": "EGA"
+   },
+   "away": {
+    "id": "demo-fb-rvt",
+    "name": "Riverside Town",
+    "short": "RVT"
+   },
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 0,
+     "away": 2,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Eastgate Bowl",
+   "round": "Matchday 16",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-live-1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "live",
+   "status_text": "Live",
+   "status_detail": null,
+   "start_time": "2026-12-06T11:14:00Z",
+   "original_start_time": null,
+   "clock": "60'",
+   "period_label": "2nd half",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-pwc",
+    "name": "Portwell City",
+    "short": "PWC"
+   },
+   "away": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 1,
+     "away": 1,
+     "home_detail": null,
+     "away_detail": null
+    },
+    {
+     "label": "2nd half",
+     "home": 0,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Portwell Park",
+   "round": "Matchday 16",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-t1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "scheduled",
+   "status_text": "Scheduled",
+   "status_detail": null,
+   "start_time": "2026-12-06T14:45:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-kiu",
+    "name": "Kilima United",
+    "short": "KIU"
+   },
+   "away": {
+    "id": "demo-fb-hmf",
+    "name": "Highmoor FC",
+    "short": "HMF"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Kilima Park",
+   "round": "Matchday 16",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-n1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "scheduled",
+   "status_text": "Scheduled",
+   "status_detail": null,
+   "start_time": "2026-12-07T19:00:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "away": {
+    "id": "demo-fb-rvt",
+    "name": "Riverside Town",
+    "short": "RVT"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Northbridge Lane",
+   "round": "Matchday 17",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-n2",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "scheduled",
+   "status_text": "Scheduled",
+   "status_detail": null,
+   "start_time": "2026-12-09T14:00:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-ega",
+    "name": "Eastgate Athletic",
+    "short": "EGA"
+   },
+   "away": {
+    "id": "demo-fb-kiu",
+    "name": "Kilima United",
+    "short": "KIU"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Eastgate Bowl",
+   "round": "Matchday 17",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-n3",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "scheduled",
+   "status_text": "Scheduled",
+   "status_detail": null,
+   "start_time": "2026-12-11T16:30:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-hmf",
+    "name": "Highmoor FC",
+    "short": "HMF"
+   },
+   "away": {
+    "id": "demo-fb-pwc",
+    "name": "Portwell City",
+    "short": "PWC"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Highmoor Ground",
+   "round": "Matchday 18",
+   "is_demo": true
+  }
+ ],
+ "results": [
+  {
+   "id": "demo-fb-y1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "finished",
+   "status_text": "Finished",
+   "status_detail": null,
+   "start_time": "2026-12-05T19:00:00Z",
+   "original_start_time": null,
+   "clock": "FT",
+   "period_label": "Full time",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "away": {
+    "id": "demo-fb-ega",
+    "name": "Eastgate Athletic",
+    "short": "EGA"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 1,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    },
+    {
+     "label": "2nd half",
+     "home": 1,
+     "away": 1,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Northbridge Lane",
+   "round": "Matchday 15",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-y2",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "finished",
+   "status_text": "Finished",
+   "status_detail": null,
+   "start_time": "2026-12-05T16:30:00Z",
+   "original_start_time": null,
+   "clock": "FT",
+   "period_label": "Full time",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-rvt",
+    "name": "Riverside Town",
+    "short": "RVT"
+   },
+   "away": {
+    "id": "demo-fb-kiu",
+    "name": "Kilima United",
+    "short": "KIU"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 0,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    },
+    {
+     "label": "2nd half",
+     "home": 0,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Riverside Meadow",
+   "round": "Matchday 15",
+   "is_demo": true
+  }
+ ],
+ "standings": {
+  "competition_id": "demo-fb-league",
+  "rows": [
+   {
+    "position": 1,
+    "team_id": "demo-fb-nbr",
+    "team_name": "Northbridge Rovers",
+    "played": 16,
+    "won": 11,
+    "drawn": 3,
+    "lost": 2,
+    "scored": 32,
+    "conceded": 14,
+    "points": 36,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 2,
+    "team_id": "demo-fb-pwc",
+    "team_name": "Portwell City",
+    "played": 16,
+    "won": 9,
+    "drawn": 4,
+    "lost": 3,
+    "scored": 27,
+    "conceded": 16,
+    "points": 31,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 3,
+    "team_id": "demo-fb-ega",
+    "team_name": "Eastgate Athletic",
+    "played": 16,
+    "won": 7,
+    "drawn": 3,
+    "lost": 6,
+    "scored": 23,
+    "conceded": 22,
+    "points": 24,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 4,
+    "team_id": "demo-fb-rvt",
+    "team_name": "Riverside Town",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "scored": 20,
+    "conceded": 20,
+    "points": 23,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 5,
+    "team_id": "demo-fb-kiu",
+    "team_name": "Kilima United",
+    "played": 15,
+    "won": 3,
+    "drawn": 4,
+    "lost": 8,
+    "scored": 13,
+    "conceded": 24,
+    "points": 13,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 6,
+    "team_id": "demo-fb-hmf",
+    "team_name": "Highmoor FC",
+    "played": 15,
+    "won": 1,
+    "drawn": 3,
+    "lost": 11,
+    "scored": 9,
+    "conceded": 29,
+    "points": 6,
+    "form": null,
+    "group": null
+   }
+  ],
+  "updated_at": "2026-12-06T11:50:00Z",
+  "live": true,
+  "highlight_team_ids": [],
+  "freshness": {
+   "last_updated": "2026-12-06T11:50:00Z",
+   "stale": false,
+   "reason": null
+  }
+ },
+ "leaders": [
+  {
+   "competition_id": "demo-fb-league",
+   "category": "goals",
+   "label": "Top scorers",
+   "entries": [
+    {
+     "rank": 1,
+     "player_id": "demo-fb-nbr-p14",
+     "player_name": "Emeka Brandt",
+     "team_id": "demo-fb-nbr",
+     "team_name": "Northbridge Rovers",
+     "value": 8
+    },
+    {
+     "rank": 2,
+     "player_id": "demo-fb-hmf-p8",
+     "player_name": "Ilias Wekesa",
+     "team_id": "demo-fb-hmf",
+     "team_name": "Highmoor FC",
+     "value": 8
+    },
+    {
+     "rank": 3,
+     "player_id": "demo-fb-rvt-p10",
+     "player_name": "Kai Lindahl",
+     "team_id": "demo-fb-rvt",
+     "team_name": "Riverside Town",
+     "value": 7
+    },
+    {
+     "rank": 4,
+     "player_id": "demo-fb-nbr-p10",
+     "player_name": "Kofi Farrow",
+     "team_id": "demo-fb-nbr",
+     "team_name": "Northbridge Rovers",
+     "value": 7
+    },
+    {
+     "rank": 5,
+     "player_id": "demo-fb-pwc-p14",
+     "player_name": "Omar Brandt",
+     "team_id": "demo-fb-pwc",
+     "team_name": "Portwell City",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "competition_id": "demo-fb-league",
+   "category": "assists",
+   "label": "Assists",
+   "entries": [
+    {
+     "rank": 1,
+     "player_id": "demo-fb-nbr-p9",
+     "player_name": "Bram Achieng",
+     "team_id": "demo-fb-nbr",
+     "team_name": "Northbridge Rovers",
+     "value": 5
+    },
+    {
+     "rank": 2,
+     "player_id": "demo-fb-kiu-p8",
+     "player_name": "Bram Quist",
+     "team_id": "demo-fb-kiu",
+     "team_name": "Kilima United",
+     "value": 5
+    },
+    {
+     "rank": 3,
+     "player_id": "demo-fb-hmf-p13",
+     "player_name": "Nico Yilmaz",
+     "team_id": "demo-fb-hmf",
+     "team_name": "Highmoor FC",
+     "value": 5
+    },
+    {
+     "rank": 4,
+     "player_id": "demo-fb-ega-p8",
+     "player_name": "Owen Esposo",
+     "team_id": "demo-fb-ega",
+     "team_name": "Eastgate Athletic",
+     "value": 5
+    },
+    {
+     "rank": 5,
+     "player_id": "demo-fb-rvt-p7",
+     "player_name": "Owen Uhlig",
+     "team_id": "demo-fb-rvt",
+     "team_name": "Riverside Town",
+     "value": 5
+    }
+   ]
+  }
+ ],
+ "features": {
+  "fixtures": "available",
+  "live_scores": "available",
+  "events": "available",
+  "statistics": "available",
+  "standings": "available",
+  "leaders": "available",
+  "squads": "available",
+  "player_stats": "available",
+  "news": "available",
+  "lineups": "available",
+  "commentary": "partial",
+  "highlights": "partial",
+  "webhooks": "available"
+ },
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

@@ -1,0 +1,605 @@
+{
+ "team": {
+  "id": "demo-fb-nbr",
+  "sport": "football",
+  "name": "Northbridge Rovers",
+  "short_name": "NBR",
+  "country": "Demo Republic",
+  "competition_ids": [
+   "demo-fb-league",
+   "demo-fb-cup"
+  ],
+  "is_demo": true
+ },
+ "upcoming": [
+  {
+   "id": "demo-fb-live-1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "live",
+   "status_text": "Live",
+   "status_detail": null,
+   "start_time": "2026-12-06T11:14:00Z",
+   "original_start_time": null,
+   "clock": "60'",
+   "period_label": "2nd half",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-pwc",
+    "name": "Portwell City",
+    "short": "PWC"
+   },
+   "away": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 1,
+     "away": 1,
+     "home_detail": null,
+     "away_detail": null
+    },
+    {
+     "label": "2nd half",
+     "home": 0,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Portwell Park",
+   "round": "Matchday 16",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-pst-1",
+   "sport": "football",
+   "competition_id": "demo-fb-cup",
+   "competition_name": "Lakeside Challenge Cup (Demo)",
+   "status": "postponed",
+   "status_text": "Postponed",
+   "status_detail": "Postponed – waterlogged pitch. New date to be confirmed.",
+   "start_time": "2026-12-06T16:45:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-hmf",
+    "name": "Highmoor FC",
+    "short": "HMF"
+   },
+   "away": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Highmoor Ground",
+   "round": "Quarter-final",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-n1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "scheduled",
+   "status_text": "Scheduled",
+   "status_detail": null,
+   "start_time": "2026-12-07T19:00:00Z",
+   "original_start_time": null,
+   "clock": null,
+   "period_label": null,
+   "situation": null,
+   "home": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "away": {
+    "id": "demo-fb-rvt",
+    "name": "Riverside Town",
+    "short": "RVT"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "period_scores": [],
+   "venue": "Northbridge Lane",
+   "round": "Matchday 17",
+   "is_demo": true
+  }
+ ],
+ "recent": [
+  {
+   "id": "demo-fb-y1",
+   "sport": "football",
+   "competition_id": "demo-fb-league",
+   "competition_name": "Coastal Premier Division (Demo)",
+   "status": "finished",
+   "status_text": "Finished",
+   "status_detail": null,
+   "start_time": "2026-12-05T19:00:00Z",
+   "original_start_time": null,
+   "clock": "FT",
+   "period_label": "Full time",
+   "situation": null,
+   "home": {
+    "id": "demo-fb-nbr",
+    "name": "Northbridge Rovers",
+    "short": "NBR"
+   },
+   "away": {
+    "id": "demo-fb-ega",
+    "name": "Eastgate Athletic",
+    "short": "EGA"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "period_scores": [
+    {
+     "label": "1st half",
+     "home": 1,
+     "away": 0,
+     "home_detail": null,
+     "away_detail": null
+    },
+    {
+     "label": "2nd half",
+     "home": 1,
+     "away": 1,
+     "home_detail": null,
+     "away_detail": null
+    }
+   ],
+   "venue": "Northbridge Lane",
+   "round": "Matchday 15",
+   "is_demo": true
+  }
+ ],
+ "standings": {
+  "competition_id": "demo-fb-league",
+  "rows": [
+   {
+    "position": 1,
+    "team_id": "demo-fb-nbr",
+    "team_name": "Northbridge Rovers",
+    "played": 16,
+    "won": 11,
+    "drawn": 3,
+    "lost": 2,
+    "scored": 32,
+    "conceded": 14,
+    "points": 36,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 2,
+    "team_id": "demo-fb-pwc",
+    "team_name": "Portwell City",
+    "played": 16,
+    "won": 9,
+    "drawn": 4,
+    "lost": 3,
+    "scored": 27,
+    "conceded": 16,
+    "points": 31,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 3,
+    "team_id": "demo-fb-ega",
+    "team_name": "Eastgate Athletic",
+    "played": 16,
+    "won": 7,
+    "drawn": 3,
+    "lost": 6,
+    "scored": 23,
+    "conceded": 22,
+    "points": 24,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 4,
+    "team_id": "demo-fb-rvt",
+    "team_name": "Riverside Town",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "scored": 20,
+    "conceded": 20,
+    "points": 23,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 5,
+    "team_id": "demo-fb-kiu",
+    "team_name": "Kilima United",
+    "played": 15,
+    "won": 3,
+    "drawn": 4,
+    "lost": 8,
+    "scored": 13,
+    "conceded": 24,
+    "points": 13,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 6,
+    "team_id": "demo-fb-hmf",
+    "team_name": "Highmoor FC",
+    "played": 15,
+    "won": 1,
+    "drawn": 3,
+    "lost": 11,
+    "scored": 9,
+    "conceded": 29,
+    "points": 6,
+    "form": null,
+    "group": null
+   }
+  ],
+  "updated_at": "2026-12-06T11:50:00Z",
+  "live": true,
+  "highlight_team_ids": [
+   "demo-fb-nbr"
+  ],
+  "freshness": {
+   "last_updated": "2026-12-06T11:50:00Z",
+   "stale": false,
+   "reason": null
+  }
+ },
+ "squad": [
+  {
+   "id": "demo-fb-nbr-p0",
+   "sport": "football",
+   "name": "Felix Dimitrov",
+   "team_id": "demo-fb-nbr",
+   "position": "GK",
+   "nationality": "Demo Republic",
+   "shirt_number": 1,
+   "birth_year": 1995,
+   "season_stats": {
+    "appearances": 14,
+    "goals": 1,
+    "assists": 1,
+    "yellow_cards": 1,
+    "minutes": 1133,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p1",
+   "sport": "football",
+   "name": "Juma Ibarra",
+   "team_id": "demo-fb-nbr",
+   "position": "DF",
+   "nationality": "Demo Republic",
+   "shirt_number": 2,
+   "birth_year": 1996,
+   "season_stats": {
+    "appearances": 10,
+    "goals": 1,
+    "assists": 0,
+    "yellow_cards": 1,
+    "minutes": 969,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p2",
+   "sport": "football",
+   "name": "Sami Nakamura",
+   "team_id": "demo-fb-nbr",
+   "position": "DF",
+   "nationality": "Demo Republic",
+   "shirt_number": 3,
+   "birth_year": 1997,
+   "season_stats": {
+    "appearances": 13,
+    "goals": 1,
+    "assists": 2,
+    "yellow_cards": 1,
+    "minutes": 805,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p3",
+   "sport": "football",
+   "name": "Dario Sorensen",
+   "team_id": "demo-fb-nbr",
+   "position": "DF",
+   "nationality": "Demo Republic",
+   "shirt_number": 4,
+   "birth_year": 1998,
+   "season_stats": {
+    "appearances": 9,
+    "goals": 1,
+    "assists": 1,
+    "yellow_cards": 1,
+    "minutes": 641,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p4",
+   "sport": "football",
+   "name": "Teo Yilmaz",
+   "team_id": "demo-fb-nbr",
+   "position": "DF",
+   "nationality": "Demo Republic",
+   "shirt_number": 5,
+   "birth_year": 1999,
+   "season_stats": {
+    "appearances": 8,
+    "goals": 0,
+    "assists": 2,
+    "yellow_cards": 2,
+    "minutes": 1174,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p5",
+   "sport": "football",
+   "name": "Owen Esposo",
+   "team_id": "demo-fb-nbr",
+   "position": "MF",
+   "nationality": "Demo Republic",
+   "shirt_number": 6,
+   "birth_year": 2000,
+   "season_stats": {
+    "appearances": 11,
+    "goals": 2,
+    "assists": 4,
+    "yellow_cards": 2,
+    "minutes": 1010,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p6",
+   "sport": "football",
+   "name": "Yusuf Jansen",
+   "team_id": "demo-fb-nbr",
+   "position": "MF",
+   "nationality": "Demo Republic",
+   "shirt_number": 7,
+   "birth_year": 2001,
+   "season_stats": {
+    "appearances": 14,
+    "goals": 2,
+    "assists": 0,
+    "yellow_cards": 2,
+    "minutes": 846,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p7",
+   "sport": "football",
+   "name": "Ilias Otieno",
+   "team_id": "demo-fb-nbr",
+   "position": "MF",
+   "nationality": "Demo Republic",
+   "shirt_number": 8,
+   "birth_year": 2002,
+   "season_stats": {
+    "appearances": 10,
+    "goals": 2,
+    "assists": 2,
+    "yellow_cards": 2,
+    "minutes": 682,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p8",
+   "sport": "football",
+   "name": "Kai Tavares",
+   "team_id": "demo-fb-nbr",
+   "position": "FW",
+   "nationality": "Demo Republic",
+   "shirt_number": 9,
+   "birth_year": 2003,
+   "season_stats": {
+    "appearances": 9,
+    "goals": 6,
+    "assists": 3,
+    "yellow_cards": 3,
+    "minutes": 1215,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p9",
+   "sport": "football",
+   "name": "Bram Achieng",
+   "team_id": "demo-fb-nbr",
+   "position": "FW",
+   "nationality": "Demo Republic",
+   "shirt_number": 10,
+   "birth_year": 2004,
+   "season_stats": {
+    "appearances": 12,
+    "goals": 2,
+    "assists": 5,
+    "yellow_cards": 3,
+    "minutes": 1051,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p10",
+   "sport": "football",
+   "name": "Kofi Farrow",
+   "team_id": "demo-fb-nbr",
+   "position": "FW",
+   "nationality": "Demo Republic",
+   "shirt_number": 11,
+   "birth_year": 2005,
+   "season_stats": {
+    "appearances": 8,
+    "goals": 7,
+    "assists": 1,
+    "yellow_cards": 3,
+    "minutes": 887,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p11",
+   "sport": "football",
+   "name": "Luca Kamau",
+   "team_id": "demo-fb-nbr",
+   "position": "GK",
+   "nationality": "Demo Republic",
+   "shirt_number": 12,
+   "birth_year": 1994,
+   "season_stats": {
+    "appearances": 11,
+    "goals": 1,
+    "assists": 0,
+    "yellow_cards": 3,
+    "minutes": 723,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p12",
+   "sport": "football",
+   "name": "Nico Pereira",
+   "team_id": "demo-fb-nbr",
+   "position": "DF",
+   "nationality": "Demo Republic",
+   "shirt_number": 13,
+   "birth_year": 1995,
+   "season_stats": {
+    "appearances": 10,
+    "goals": 0,
+    "assists": 1,
+    "yellow_cards": 0,
+    "minutes": 1256,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p13",
+   "sport": "football",
+   "name": "Mateo Uhlig",
+   "team_id": "demo-fb-nbr",
+   "position": "MF",
+   "nationality": "Demo Republic",
+   "shirt_number": 14,
+   "birth_year": 1996,
+   "season_stats": {
+    "appearances": 13,
+    "goals": 0,
+    "assists": 0,
+    "yellow_cards": 0,
+    "minutes": 1092,
+    "expected_goals": null
+   },
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-nbr-p14",
+   "sport": "football",
+   "name": "Emeka Brandt",
+   "team_id": "demo-fb-nbr",
+   "position": "FW",
+   "nationality": "Demo Republic",
+   "shirt_number": 15,
+   "birth_year": 1997,
+   "season_stats": {
+    "appearances": 9,
+    "goals": 8,
+    "assists": 2,
+    "yellow_cards": 0,
+    "minutes": 928,
+    "expected_goals": null
+   },
+   "is_demo": true
+  }
+ ],
+ "news": [
+  {
+   "id": "demo-news-n1",
+   "title": "Portwell City v Northbridge Rovers: what to watch",
+   "summary": "Northbridge arrive top of the table; Portwell have won four straight at home.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n1",
+   "published_at": "2026-12-06T06:50:00Z",
+   "kind": "preview",
+   "team_ids": [
+    "demo-fb-pwc",
+    "demo-fb-nbr"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true
+  },
+  {
+   "id": "demo-news-n2",
+   "title": "Northbridge edge Eastgate in a five-card derby",
+   "summary": "A late winner settled a tense evening at Northbridge Lane.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n2",
+   "published_at": "2026-12-05T17:50:00Z",
+   "kind": "review",
+   "team_ids": [
+    "demo-fb-nbr",
+    "demo-fb-ega"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true
+  }
+ ],
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

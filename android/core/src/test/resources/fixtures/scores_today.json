@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-06",
+ "tz": "Africa/Nairobi",
+ "groups": [
+  {
+   "competition": {
+    "id": "demo-fb-league",
+    "name": "Coastal Premier Division (Demo)",
+    "sport": "football"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-fb-ht-1",
+     "sport": "football",
+     "competition_id": "demo-fb-league",
+     "competition_name": "Coastal Premier Division (Demo)",
+     "status": "break",
+     "status_text": "Break",
+     "status_detail": null,
+     "start_time": "2026-12-06T10:58:00Z",
+     "original_start_time": null,
+     "clock": "HT",
+     "period_label": "Half-time",
+     "situation": null,
+     "home": {
+      "id": "demo-fb-ega",
+      "name": "Eastgate Athletic",
+      "short": "EGA"
+     },
+     "away": {
+      "id": "demo-fb-rvt",
+      "name": "Riverside Town",
+      "short": "RVT"
+     },
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "period_scores": [
+      {
+       "label": "1st half",
+       "home": 0,
+       "away": 2,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Eastgate Bowl",
+     "round": "Matchday 16",
+     "is_demo": true
+    },
+    {
+     "id": "demo-fb-live-1",
+     "sport": "football",
+     "competition_id": "demo-fb-league",
+     "competition_name": "Coastal Premier Division (Demo)",
+     "status": "live",
+     "status_text": "Live",
+     "status_detail": null,
+     "start_time": "2026-12-06T11:14:00Z",
+     "original_start_time": null,
+     "clock": "60'",
+     "period_label": "2nd half",
+     "situation": null,
+     "home": {
+      "id": "demo-fb-pwc",
+      "name": "Portwell City",
+      "short": "PWC"
+     },
+     "away": {
+      "id": "demo-fb-nbr",
+      "name": "Northbridge Rovers",
+      "short": "NBR"
+     },
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "period_scores": [
+      {
+       "label": "1st half",
+       "home": 1,
+       "away": 1,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "2nd half",
+       "home": 0,
+       "away": 0,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Portwell Park",
+     "round": "Matchday 16",
+     "is_demo": true
+    },
+    {
+     "id": "demo-fb-t1",
+     "sport": "football",
+     "competition_id": "demo-fb-league",
+     "competition_name": "Coastal Premier Division (Demo)",
+     "status": "scheduled",
+     "status_text": "Scheduled",
+     "status_detail": null,
+     "start_time": "2026-12-06T14:45:00Z",
+     "original_start_time": null,
+     "clock": null,
+     "period_label": null,
+     "situation": null,
+     "home": {
+      "id": "demo-fb-kiu",
+      "name": "Kilima United",
+      "short": "KIU"
+     },
+     "away": {
+      "id": "demo-fb-hmf",
+      "name": "Highmoor FC",
+      "short": "HMF"
+     },
+     "score": {
+      "home": null,
+      "away": null
+     },
+     "period_scores": [],
+     "venue": "Kilima Park",
+     "round": "Matchday 16",
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-fb-cup",
+    "name": "Lakeside Challenge Cup (Demo)",
+    "sport": "football"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-fb-pst-1",
+     "sport": "football",
+     "competition_id": "demo-fb-cup",
+     "competition_name": "Lakeside Challenge Cup (Demo)",
+     "status": "postponed",
+     "status_text": "Postponed",
+     "status_detail": "Postponed – waterlogged pitch. New date to be confirmed.",
+     "start_time": "2026-12-06T16:45:00Z",
+     "original_start_time": null,
+     "clock": null,
+     "period_label": null,
+     "situation": null,
+     "home": {
+      "id": "demo-fb-hmf",
+      "name": "Highmoor FC",
+      "short": "HMF"
+     },
+     "away": {
+      "id": "demo-fb-nbr",
+      "name": "Northbridge Rovers",
+      "short": "NBR"
+     },
+     "score": {
+      "home": null,
+      "away": null
+     },
+     "period_scores": [],
+     "venue": "Highmoor Ground",
+     "round": "Quarter-final",
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-af-league",
+    "name": "Northern Gridiron League (Demo)",
+    "sport": "american_football"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-af-live-1",
+     "sport": "american_football",
+     "competition_id": "demo-af-league",
+     "competition_name": "Northern Gridiron League (Demo)",
+     "status": "live",
+     "status_text": "Live",
+     "status_detail": null,
+     "start_time": "2026-12-06T10:15:00Z",
+     "original_start_time": null,
+     "clock": "08:41",
+     "period_label": "Q3",
+     "situation": "2nd & 6 at GFC 41",
+     "home": {
+      "id": "demo-af-tbl",
+      "name": "Timber Bay Lumberjacks",
+      "short": "TBL"
+     },
+     "away": {
+      "id": "demo-af-gfc",
+      "name": "Granite Falls Comets",
+      "short": "GFC"
+     },
+     "score": {
+      "home": 17,
+      "away": 14
+     },
+     "period_scores": [
+      {
+       "label": "Q1",
+       "home": 7,
+       "away": 7,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "Q2",
+       "home": 10,
+       "away": 7,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "Q3",
+       "home": 0,
+       "away": 0,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Timber Bay Field",
+     "round": "Week 13",
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-bb-league",
+    "name": "Metro Hoops League (Demo)",
+    "sport": "basketball"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-bb-live-1",
+     "sport": "basketball",
+     "competition_id": "demo-bb-league",
+     "competition_name": "Metro Hoops League (Demo)",
+     "status": "break",
+     "status_text": "Break",
+     "status_detail": null,
+     "start_time": "2026-12-06T10:40:00Z",
+     "original_start_time": null,
+     "clock": "HT",
+     "period_label": "Half-time",
+     "situation": null,
+     "home": {
+      "id": "demo-bb-upv",
+      "name": "Uptown Volts",
+      "short": "UPV"
+     },
+     "away": {
+      "id": "demo-bb-hbk",
+      "name": "Harbor Kites",
+      "short": "HBK"
+     },
+     "score": {
+      "home": 52,
+      "away": 49
+     },
+     "period_scores": [
+      {
+       "label": "Q1",
+       "home": 24,
+       "away": 26,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "Q2",
+       "home": 28,
+       "away": 23,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Volt Arena",
+     "round": null,
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-ih-league",
+    "name": "Glacier Hockey League (Demo)",
+    "sport": "ice_hockey"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-ih-live-1",
+     "sport": "ice_hockey",
+     "competition_id": "demo-ih-league",
+     "competition_name": "Glacier Hockey League (Demo)",
+     "status": "break",
+     "status_text": "Break",
+     "status_detail": null,
+     "start_time": "2026-12-06T10:22:00Z",
+     "original_start_time": null,
+     "clock": "INT",
+     "period_label": "2nd intermission",
+     "situation": null,
+     "home": {
+      "id": "demo-ih-smr",
+      "name": "Summit Ravens",
+      "short": "SMR"
+     },
+     "away": {
+      "id": "demo-ih-cdb",
+      "name": "Cedar Bay Otters",
+      "short": "CBO"
+     },
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "period_scores": [
+      {
+       "label": "P1",
+       "home": 1,
+       "away": 1,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "P2",
+       "home": 1,
+       "away": 0,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Summit Rink",
+     "round": null,
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-tn-open",
+    "name": "Harbour Open (Demo)",
+    "sport": "tennis"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-tn-live-1",
+     "sport": "tennis",
+     "competition_id": "demo-tn-open",
+     "competition_name": "Harbour Open (Demo)",
+     "status": "live",
+     "status_text": "Live",
+     "status_detail": null,
+     "start_time": "2026-12-06T10:46:00Z",
+     "original_start_time": null,
+     "clock": null,
+     "period_label": "Set 2",
+     "situation": "Okafor serving · 30–15",
+     "home": {
+      "id": "demo-tn-sli",
+      "name": "Signe Lindqvist",
+      "short": "LIN"
+     },
+     "away": {
+      "id": "demo-tn-lok",
+      "name": "Lena Okafor",
+      "short": "OKA"
+     },
+     "score": {
+      "home": 1,
+      "away": 0
+     },
+     "period_scores": [
+      {
+       "label": "Set 1",
+       "home": 6,
+       "away": 4,
+       "home_detail": null,
+       "away_detail": null
+      },
+      {
+       "label": "Set 2",
+       "home": 3,
+       "away": 5,
+       "home_detail": null,
+       "away_detail": null
+      }
+     ],
+     "venue": "Harbour Court 2",
+     "round": "Quarter-final",
+     "is_demo": true
+    }
+   ]
+  },
+  {
+   "competition": {
+    "id": "demo-ck-series",
+    "name": "Savannah T20 Series (Demo)",
+    "sport": "cricket"
+   },
+   "followed": false,
+   "matches": [
+    {
+     "id": "demo-ck-live-1",
+     "sport": "cricket",
+     "competition_id": "demo-ck-series",
+     "competition_name": "Savannah T20 Series (Demo)",
+     "status": "live",
+     "status_text": "Live",
+     "status_detail": null,
+     "start_time": "2026-12-06T09:20:00Z",
+     "original_start_time": null,
+     "clock": "Ov 16.2",
+     "period_label": "2nd innings",
+     "situation": "Kingfishers need 46 runs from 22 balls",
+     "home": {
+      "id": "demo-ck-hll",
+      "name": "Highland Lions",
+      "short": "HLL"
+     },
+     "away": {
+      "id": "demo-ck-lkf",
+      "name": "Lakeside Kingfishers",
+      "short": "LKF"
+     },
+     "score": {
+      "home": 172,
+      "away": 127
+     },
+     "period_scores": [
+      {
+       "label": "Lions innings",
+       "home": 172,
+       "away": null,
+       "home_detail": "172/5 (20 ov)",
+       "away_detail": null
+      },
+      {
+       "label": "Kingfishers innings",
+       "home": null,
+       "away": 127,
+       "home_detail": null,
+       "away_detail": "127/4 (16.2 ov)"
+      }
+     ],
+     "venue": "Highland Oval",
+     "round": null,
+     "is_demo": true
+    }
+   ]
+  }
+ ],
+ "live_count": 7,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ },
+ "demo": true
+}

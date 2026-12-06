@@ -1,0 +1,577 @@
+{
+ "id": "demo-fb-live-1",
+ "sport": "football",
+ "competition_id": "demo-fb-league",
+ "competition_name": "Coastal Premier Division (Demo)",
+ "status": "live",
+ "status_text": "Live",
+ "status_detail": null,
+ "start_time": "2026-12-06T11:14:00Z",
+ "original_start_time": null,
+ "clock": "60'",
+ "period_label": "2nd half",
+ "situation": null,
+ "home": {
+  "id": "demo-fb-pwc",
+  "name": "Portwell City",
+  "short": "PWC"
+ },
+ "away": {
+  "id": "demo-fb-nbr",
+  "name": "Northbridge Rovers",
+  "short": "NBR"
+ },
+ "score": {
+  "home": 1,
+  "away": 1
+ },
+ "period_scores": [
+  {
+   "label": "1st half",
+   "home": 1,
+   "away": 1,
+   "home_detail": null,
+   "away_detail": null
+  },
+  {
+   "label": "2nd half",
+   "home": 0,
+   "away": 0,
+   "home_detail": null,
+   "away_detail": null
+  }
+ ],
+ "venue": "Portwell Park",
+ "round": "Matchday 16",
+ "is_demo": true,
+ "events": [
+  {
+   "id": "demo-fb-live-1-e1",
+   "match_id": "demo-fb-live-1",
+   "type": "match_start",
+   "side": null,
+   "period": "1st half",
+   "clock": "0'",
+   "sort_key": 0,
+   "player_id": null,
+   "player_name": null,
+   "assist_player_name": null,
+   "detail": null,
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-fb-live-1-e2",
+   "match_id": "demo-fb-live-1",
+   "type": "yellow_card",
+   "side": "home",
+   "period": null,
+   "clock": "22'",
+   "sort_key": 1320,
+   "player_id": null,
+   "player_name": "Ilias Sorensen",
+   "assist_player_name": null,
+   "detail": null,
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-fb-live-1-e3",
+   "match_id": "demo-fb-live-1",
+   "type": "goal",
+   "side": "home",
+   "period": null,
+   "clock": "29'",
+   "sort_key": 1740,
+   "player_id": null,
+   "player_name": "Nico Tavares",
+   "assist_player_name": "Kofi Jansen",
+   "detail": null,
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-fb-live-1-e10",
+   "match_id": "demo-fb-live-1",
+   "type": "goal",
+   "side": "away",
+   "period": null,
+   "clock": "41'",
+   "sort_key": 2460,
+   "player_id": null,
+   "player_name": "Bram Achieng",
+   "assist_player_name": "Ilias Otieno",
+   "detail": null,
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-fb-live-1-e11",
+   "match_id": "demo-fb-live-1",
+   "type": "period_end",
+   "side": null,
+   "period": null,
+   "clock": "45+2'",
+   "sort_key": 2820,
+   "player_id": null,
+   "player_name": null,
+   "assist_player_name": null,
+   "detail": "Half-time",
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-fb-live-1-e12",
+   "match_id": "demo-fb-live-1",
+   "type": "goal",
+   "side": "home",
+   "period": null,
+   "clock": "58'",
+   "sort_key": 3480,
+   "player_id": null,
+   "player_name": "Mateo Achieng",
+   "assist_player_name": "Luca Otieno",
+   "detail": null,
+   "points": null,
+   "retracted": true,
+   "retraction_reason": "Goal by Mateo Achieng ruled out for offside after VAR review",
+   "revision": 2
+  },
+  {
+   "id": "demo-fb-live-1-e13",
+   "match_id": "demo-fb-live-1",
+   "type": "var_decision",
+   "side": "home",
+   "period": null,
+   "clock": "60'",
+   "sort_key": 3600,
+   "player_id": null,
+   "player_name": null,
+   "assist_player_name": null,
+   "detail": "Goal by Mateo Achieng ruled out for offside after VAR review",
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  }
+ ],
+ "statistics": [
+  {
+   "key": "possession",
+   "label": "Possession",
+   "home": 54,
+   "away": 46,
+   "unit": "%"
+  },
+  {
+   "key": "shots",
+   "label": "Shots",
+   "home": 6,
+   "away": 3,
+   "unit": null
+  },
+  {
+   "key": "shots_on_target",
+   "label": "Shots on target",
+   "home": 2,
+   "away": 1,
+   "unit": null
+  },
+  {
+   "key": "corners",
+   "label": "Corners",
+   "home": 3,
+   "away": 1,
+   "unit": null
+  },
+  {
+   "key": "fouls",
+   "label": "Fouls",
+   "home": 5,
+   "away": 6,
+   "unit": null
+  },
+  {
+   "key": "yellow_cards",
+   "label": "Yellow cards",
+   "home": 1,
+   "away": 0,
+   "unit": null
+  },
+  {
+   "key": "expected_goals",
+   "label": "Expected goals (xG)",
+   "home": null,
+   "away": null,
+   "unit": null
+  }
+ ],
+ "lineups": [
+  {
+   "side": "home",
+   "formation": "4-2-3-1",
+   "starters": [
+    {
+     "player_id": "demo-fb-pwc-p0",
+     "name": "Teo Dimitrov",
+     "number": 1,
+     "position": "GK",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p1",
+     "name": "Owen Ibarra",
+     "number": 2,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p2",
+     "name": "Yusuf Nakamura",
+     "number": 3,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p3",
+     "name": "Ilias Sorensen",
+     "number": 4,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p4",
+     "name": "Kai Yilmaz",
+     "number": 5,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p5",
+     "name": "Bram Esposo",
+     "number": 6,
+     "position": "MF",
+     "captain": true
+    },
+    {
+     "player_id": "demo-fb-pwc-p6",
+     "name": "Kofi Jansen",
+     "number": 7,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p7",
+     "name": "Luca Otieno",
+     "number": 8,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p8",
+     "name": "Nico Tavares",
+     "number": 9,
+     "position": "FW",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p9",
+     "name": "Mateo Achieng",
+     "number": 10,
+     "position": "FW",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p10",
+     "name": "Emeka Farrow",
+     "number": 11,
+     "position": "FW",
+     "captain": false
+    }
+   ],
+   "bench": [
+    {
+     "player_id": "demo-fb-pwc-p11",
+     "name": "Pavel Kamau",
+     "number": 12,
+     "position": "GK",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p12",
+     "name": "Noah Pereira",
+     "number": 13,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p13",
+     "name": "Arno Uhlig",
+     "number": 14,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-pwc-p14",
+     "name": "Omar Brandt",
+     "number": 15,
+     "position": "FW",
+     "captain": false
+    }
+   ],
+   "coach": "Coach Tomas Riedel",
+   "confirmed": true,
+   "updated_at": null
+  },
+  {
+   "side": "away",
+   "formation": "4-3-3",
+   "starters": [
+    {
+     "player_id": "demo-fb-nbr-p0",
+     "name": "Felix Dimitrov",
+     "number": 1,
+     "position": "GK",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p1",
+     "name": "Juma Ibarra",
+     "number": 2,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p2",
+     "name": "Sami Nakamura",
+     "number": 3,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p3",
+     "name": "Dario Sorensen",
+     "number": 4,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p4",
+     "name": "Teo Yilmaz",
+     "number": 5,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p5",
+     "name": "Owen Esposo",
+     "number": 6,
+     "position": "MF",
+     "captain": true
+    },
+    {
+     "player_id": "demo-fb-nbr-p6",
+     "name": "Yusuf Jansen",
+     "number": 7,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p7",
+     "name": "Ilias Otieno",
+     "number": 8,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p8",
+     "name": "Kai Tavares",
+     "number": 9,
+     "position": "FW",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p9",
+     "name": "Bram Achieng",
+     "number": 10,
+     "position": "FW",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p10",
+     "name": "Kofi Farrow",
+     "number": 11,
+     "position": "FW",
+     "captain": false
+    }
+   ],
+   "bench": [
+    {
+     "player_id": "demo-fb-nbr-p11",
+     "name": "Luca Kamau",
+     "number": 12,
+     "position": "GK",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p12",
+     "name": "Nico Pereira",
+     "number": 13,
+     "position": "DF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p13",
+     "name": "Mateo Uhlig",
+     "number": 14,
+     "position": "MF",
+     "captain": false
+    },
+    {
+     "player_id": "demo-fb-nbr-p14",
+     "name": "Emeka Brandt",
+     "number": 15,
+     "position": "FW",
+     "captain": false
+    }
+   ],
+   "coach": "Coach Ada Mbeki",
+   "confirmed": true,
+   "updated_at": null
+  }
+ ],
+ "standings": {
+  "competition_id": "demo-fb-league",
+  "rows": [
+   {
+    "position": 1,
+    "team_id": "demo-fb-nbr",
+    "team_name": "Northbridge Rovers",
+    "played": 16,
+    "won": 11,
+    "drawn": 3,
+    "lost": 2,
+    "scored": 32,
+    "conceded": 14,
+    "points": 36,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 2,
+    "team_id": "demo-fb-pwc",
+    "team_name": "Portwell City",
+    "played": 16,
+    "won": 9,
+    "drawn": 4,
+    "lost": 3,
+    "scored": 27,
+    "conceded": 16,
+    "points": 31,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 3,
+    "team_id": "demo-fb-ega",
+    "team_name": "Eastgate Athletic",
+    "played": 16,
+    "won": 7,
+    "drawn": 3,
+    "lost": 6,
+    "scored": 23,
+    "conceded": 22,
+    "points": 24,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 4,
+    "team_id": "demo-fb-rvt",
+    "team_name": "Riverside Town",
+    "played": 16,
+    "won": 6,
+    "drawn": 5,
+    "lost": 5,
+    "scored": 20,
+    "conceded": 20,
+    "points": 23,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 5,
+    "team_id": "demo-fb-kiu",
+    "team_name": "Kilima United",
+    "played": 15,
+    "won": 3,
+    "drawn": 4,
+    "lost": 8,
+    "scored": 13,
+    "conceded": 24,
+    "points": 13,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 6,
+    "team_id": "demo-fb-hmf",
+    "team_name": "Highmoor FC",
+    "played": 15,
+    "won": 1,
+    "drawn": 3,
+    "lost": 11,
+    "scored": 9,
+    "conceded": 29,
+    "points": 6,
+    "form": null,
+    "group": null
+   }
+  ],
+  "updated_at": "2026-12-06T11:50:00Z",
+  "live": true,
+  "highlight_team_ids": [
+   "demo-fb-nbr",
+   "demo-fb-pwc"
+  ],
+  "freshness": {
+   "last_updated": "2026-12-06T11:50:00Z",
+   "stale": false,
+   "reason": null
+  }
+ },
+ "highlights": [],
+ "audio": null,
+ "commentary_available": true,
+ "features": {
+  "fixtures": "available",
+  "live_scores": "available",
+  "events": "available",
+  "statistics": "available",
+  "standings": "available",
+  "leaders": "available",
+  "squads": "available",
+  "player_stats": "available",
+  "news": "available",
+  "lineups": "available",
+  "commentary": "partial",
+  "highlights": "partial",
+  "webhooks": "available"
+ },
+ "detail_unavailable_reason": null,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

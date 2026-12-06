@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: smf
+          POSTGRES_PASSWORD: smf
+          POSTGRES_DB: statsmatchfocus
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U smf -d statsmatchfocus"
+          --health-interval 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - name: Unit and API tests (FastAPI tests run here)
+        run: pytest -rs
+      - name: Store SQL against PostgreSQL
+        env:
+          PGPASSWORD: smf
+        run: python scripts/verify_postgres_sql.py | psql -v ON_ERROR_STOP=1 -h localhost -U smf -d statsmatchfocus
+      - name: Demo event sequence
+        run: python -m app.simulate && python -m app.simulate --gridiron
+
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Core tests, app unit tests, debug APK
+        run: ./gradlew --no-daemon :core:test :app:testDebugUnitTest :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: statsmatchfocus-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk

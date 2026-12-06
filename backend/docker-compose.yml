@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: smf
+      POSTGRES_PASSWORD: smf
+      POSTGRES_DB: statsmatchfocus
+    ports:
+      - "5432:5432"
+    volumes:
+      - smf-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smf -d statsmatchfocus"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql://smf:smf@db:5432/statsmatchfocus
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  smf-db:

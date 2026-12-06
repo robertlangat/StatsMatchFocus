@@ -1,0 +1,104 @@
+{
+ "id": "demo-tn-live-1",
+ "sport": "tennis",
+ "competition_id": "demo-tn-open",
+ "competition_name": "Harbour Open (Demo)",
+ "status": "live",
+ "status_text": "Live",
+ "status_detail": null,
+ "start_time": "2026-12-06T10:46:00Z",
+ "original_start_time": null,
+ "clock": null,
+ "period_label": "Set 2",
+ "situation": "Okafor serving · 30–15",
+ "home": {
+  "id": "demo-tn-sli",
+  "name": "Signe Lindqvist",
+  "short": "LIN"
+ },
+ "away": {
+  "id": "demo-tn-lok",
+  "name": "Lena Okafor",
+  "short": "OKA"
+ },
+ "score": {
+  "home": 1,
+  "away": 0
+ },
+ "period_scores": [
+  {
+   "label": "Set 1",
+   "home": 6,
+   "away": 4,
+   "home_detail": null,
+   "away_detail": null
+  },
+  {
+   "label": "Set 2",
+   "home": 3,
+   "away": 5,
+   "home_detail": null,
+   "away_detail": null
+  }
+ ],
+ "venue": "Harbour Court 2",
+ "round": "Quarter-final",
+ "is_demo": true,
+ "events": [],
+ "statistics": [
+  {
+   "key": "aces",
+   "label": "Aces",
+   "home": 5,
+   "away": 3,
+   "unit": null
+  },
+  {
+   "key": "double_faults",
+   "label": "Double faults",
+   "home": 1,
+   "away": 2,
+   "unit": null
+  },
+  {
+   "key": "first_serve_pct",
+   "label": "1st serve in",
+   "home": 61,
+   "away": 70,
+   "unit": "%"
+  },
+  {
+   "key": "break_points_won",
+   "label": "Break points won",
+   "home": 1,
+   "away": 2,
+   "unit": null
+  }
+ ],
+ "lineups": null,
+ "standings": null,
+ "highlights": [],
+ "audio": null,
+ "commentary_available": false,
+ "features": {
+  "fixtures": "available",
+  "live_scores": "available",
+  "events": "available",
+  "statistics": "available",
+  "standings": "unavailable",
+  "leaders": "unavailable",
+  "squads": "unavailable",
+  "player_stats": "available",
+  "news": "available",
+  "lineups": "unavailable",
+  "commentary": "unavailable",
+  "highlights": "unavailable",
+  "webhooks": "available"
+ },
+ "detail_unavailable_reason": null,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

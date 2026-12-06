@@ -1,0 +1,36 @@
+{
+ "player": {
+  "id": "demo-fb-nbr-p9",
+  "sport": "football",
+  "name": "Bram Achieng",
+  "team_id": "demo-fb-nbr",
+  "position": "FW",
+  "nationality": "Demo Republic",
+  "shirt_number": 10,
+  "birth_year": 2004,
+  "season_stats": {
+   "appearances": 12,
+   "goals": 2,
+   "assists": 5,
+   "yellow_cards": 3,
+   "minutes": 1051,
+   "expected_goals": null
+  },
+  "is_demo": true
+ },
+ "team_name": "Northbridge Rovers",
+ "recent_performances": [
+  {
+   "match_id": "demo-fb-y1",
+   "date_utc": "2026-12-05T19:00:00Z",
+   "opponent": "Eastgate Athletic",
+   "competition_id": "demo-fb-league",
+   "stats": {
+    "scored": 1,
+    "assists": 0,
+    "minutes": null
+   },
+   "summary": "1 scored, 0 assists"
+  }
+ ]
+}

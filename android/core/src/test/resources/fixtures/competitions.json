@@ -1,0 +1,67 @@
+{
+ "competitions": [
+  {
+   "id": "demo-fb-league",
+   "sport": "football",
+   "name": "Coastal Premier Division (Demo)",
+   "country": "Demo Republic",
+   "kind": "league",
+   "season": "2026/27",
+   "is_demo": true
+  },
+  {
+   "id": "demo-fb-cup",
+   "sport": "football",
+   "name": "Lakeside Challenge Cup (Demo)",
+   "country": "Demo Republic",
+   "kind": "cup",
+   "season": "2026/27",
+   "is_demo": true
+  },
+  {
+   "id": "demo-af-league",
+   "sport": "american_football",
+   "name": "Northern Gridiron League (Demo)",
+   "country": "Demo Republic",
+   "kind": "league",
+   "season": "2026",
+   "is_demo": true
+  },
+  {
+   "id": "demo-bb-league",
+   "sport": "basketball",
+   "name": "Metro Hoops League (Demo)",
+   "country": "Demo Republic",
+   "kind": "league",
+   "season": "2026/27",
+   "is_demo": true
+  },
+  {
+   "id": "demo-ih-league",
+   "sport": "ice_hockey",
+   "name": "Glacier Hockey League (Demo)",
+   "country": "Demo Republic",
+   "kind": "league",
+   "season": "2026/27",
+   "is_demo": true
+  },
+  {
+   "id": "demo-tn-open",
+   "sport": "tennis",
+   "name": "Harbour Open (Demo)",
+   "country": "Demo Republic",
+   "kind": "tour",
+   "season": "2026",
+   "is_demo": true
+  },
+  {
+   "id": "demo-ck-series",
+   "sport": "cricket",
+   "name": "Savannah T20 Series (Demo)",
+   "country": "Demo Republic",
+   "kind": "league",
+   "season": "2026/27",
+   "is_demo": true
+  }
+ ]
+}

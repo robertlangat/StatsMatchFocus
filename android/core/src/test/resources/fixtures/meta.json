@@ -1,0 +1,156 @@
+{
+ "mode": "demo",
+ "provider": "demo",
+ "demo": true,
+ "sports": [
+  {
+   "sport": "football",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "available",
+    "leaders": "available",
+    "squads": "available",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "available",
+    "commentary": "partial",
+    "highlights": "partial",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-fb-league",
+    "demo-fb-cup"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  },
+  {
+   "sport": "american_football",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "available",
+    "leaders": "available",
+    "squads": "available",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "unavailable",
+    "commentary": "unavailable",
+    "highlights": "unavailable",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-af-league"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  },
+  {
+   "sport": "basketball",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "available",
+    "leaders": "available",
+    "squads": "available",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "unavailable",
+    "commentary": "unavailable",
+    "highlights": "unavailable",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-bb-league"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  },
+  {
+   "sport": "ice_hockey",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "available",
+    "leaders": "available",
+    "squads": "available",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "unavailable",
+    "commentary": "unavailable",
+    "highlights": "unavailable",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-ih-league"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  },
+  {
+   "sport": "tennis",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "unavailable",
+    "leaders": "unavailable",
+    "squads": "unavailable",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "unavailable",
+    "commentary": "unavailable",
+    "highlights": "unavailable",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-tn-open"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  },
+  {
+   "sport": "cricket",
+   "available": true,
+   "features": {
+    "fixtures": "available",
+    "live_scores": "available",
+    "events": "available",
+    "statistics": "available",
+    "standings": "available",
+    "leaders": "available",
+    "squads": "available",
+    "player_stats": "available",
+    "news": "available",
+    "lineups": "unavailable",
+    "commentary": "unavailable",
+    "highlights": "unavailable",
+    "webhooks": "available"
+   },
+   "competitions": [
+    "demo-ck-series"
+   ],
+   "notes": "Demo data: fictional teams and scripted events."
+  }
+ ],
+ "alert_kinds": [
+  "match_start",
+  "goal",
+  "touchdown",
+  "other_score",
+  "red_card",
+  "final_score",
+  "status_change"
+ ],
+ "server_time": "2026-12-06T11:50:00Z"
+}

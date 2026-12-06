@@ -1,0 +1,182 @@
+{
+ "id": "demo-bb-live-1",
+ "sport": "basketball",
+ "competition_id": "demo-bb-league",
+ "competition_name": "Metro Hoops League (Demo)",
+ "status": "break",
+ "status_text": "Break",
+ "status_detail": null,
+ "start_time": "2026-12-06T10:40:00Z",
+ "original_start_time": null,
+ "clock": "HT",
+ "period_label": "Half-time",
+ "situation": null,
+ "home": {
+  "id": "demo-bb-upv",
+  "name": "Uptown Volts",
+  "short": "UPV"
+ },
+ "away": {
+  "id": "demo-bb-hbk",
+  "name": "Harbor Kites",
+  "short": "HBK"
+ },
+ "score": {
+  "home": 52,
+  "away": 49
+ },
+ "period_scores": [
+  {
+   "label": "Q1",
+   "home": 24,
+   "away": 26,
+   "home_detail": null,
+   "away_detail": null
+  },
+  {
+   "label": "Q2",
+   "home": 28,
+   "away": 23,
+   "home_detail": null,
+   "away_detail": null
+  }
+ ],
+ "venue": "Volt Arena",
+ "round": null,
+ "is_demo": true,
+ "events": [],
+ "statistics": [
+  {
+   "key": "fg_pct",
+   "label": "Field goal %",
+   "home": 47.5,
+   "away": 45.0,
+   "unit": "%"
+  },
+  {
+   "key": "three_made",
+   "label": "3-pointers made",
+   "home": 6,
+   "away": 7,
+   "unit": null
+  },
+  {
+   "key": "rebounds",
+   "label": "Rebounds",
+   "home": 24,
+   "away": 19,
+   "unit": null
+  },
+  {
+   "key": "assists",
+   "label": "Assists",
+   "home": 12,
+   "away": 10,
+   "unit": null
+  },
+  {
+   "key": "turnovers",
+   "label": "Turnovers",
+   "home": null,
+   "away": null,
+   "unit": null
+  }
+ ],
+ "lineups": null,
+ "standings": {
+  "competition_id": "demo-bb-league",
+  "rows": [
+   {
+    "position": 1,
+    "team_id": "demo-bb-upv",
+    "team_name": "Uptown Volts",
+    "played": 21,
+    "won": 15,
+    "drawn": 0,
+    "lost": 6,
+    "scored": null,
+    "conceded": null,
+    "points": null,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 2,
+    "team_id": "demo-bb-hbk",
+    "team_name": "Harbor Kites",
+    "played": 21,
+    "won": 14,
+    "drawn": 0,
+    "lost": 7,
+    "scored": null,
+    "conceded": null,
+    "points": null,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 3,
+    "team_id": "demo-bb-cno",
+    "team_name": "Canyon Owls",
+    "played": 22,
+    "won": 10,
+    "drawn": 0,
+    "lost": 12,
+    "scored": null,
+    "conceded": null,
+    "points": null,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 4,
+    "team_id": "demo-bb-dlp",
+    "team_name": "Delta Pilots",
+    "played": 22,
+    "won": 4,
+    "drawn": 0,
+    "lost": 18,
+    "scored": null,
+    "conceded": null,
+    "points": null,
+    "form": null,
+    "group": null
+   }
+  ],
+  "updated_at": "2026-12-06T11:50:00Z",
+  "live": true,
+  "highlight_team_ids": [
+   "demo-bb-hbk",
+   "demo-bb-upv"
+  ],
+  "freshness": {
+   "last_updated": "2026-12-06T11:50:00Z",
+   "stale": false,
+   "reason": null
+  }
+ },
+ "highlights": [],
+ "audio": null,
+ "commentary_available": false,
+ "features": {
+  "fixtures": "available",
+  "live_scores": "available",
+  "events": "available",
+  "statistics": "available",
+  "standings": "available",
+  "leaders": "available",
+  "squads": "available",
+  "player_stats": "available",
+  "news": "available",
+  "lineups": "unavailable",
+  "commentary": "unavailable",
+  "highlights": "unavailable",
+  "webhooks": "available"
+ },
+ "detail_unavailable_reason": null,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

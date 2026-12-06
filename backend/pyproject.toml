@@ -1,0 +1,9 @@
+[project]
+name = "statsmatchfocus-backend"
+version = "1.0.0"
+description = "StatsMatchFocus live scores backend (FastAPI + PostgreSQL)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,53 @@
+{
+ "match_id": "demo-fb-live-1",
+ "mode": "licensed",
+ "source_label": "Derived from official match events",
+ "entries": [
+  {
+   "id": "derived-demo-fb-live-1-e12",
+   "match_id": "demo-fb-live-1",
+   "clock": "58'",
+   "sort_key": 3480,
+   "text": "Goal for Portwell City – Mateo Achieng, assisted by Luca Otieno. — Cancelled: Goal by Mateo Achieng ruled out for offside after VAR review.",
+   "source": "Derived from official match events",
+   "event_id": "demo-fb-live-1-e12",
+   "retracted": true
+  },
+  {
+   "id": "demo-fb-live-1-c3",
+   "match_id": "demo-fb-live-1",
+   "clock": "29'",
+   "sort_key": 1740,
+   "text": "GOAL! Nico Tavares finishes low after a sharp one-two.",
+   "source": "Demo commentary (sample text)",
+   "event_id": "demo-fb-live-1-e3",
+   "retracted": false
+  },
+  {
+   "id": "demo-fb-live-1-c2",
+   "match_id": "demo-fb-live-1",
+   "clock": "12'",
+   "sort_key": 720,
+   "text": "Northbridge settle into long spells of possession.",
+   "source": "Demo commentary (sample text)",
+   "event_id": null,
+   "retracted": false
+  },
+  {
+   "id": "demo-fb-live-1-c1",
+   "match_id": "demo-fb-live-1",
+   "clock": "0'",
+   "sort_key": 0,
+   "text": "Kick-off at Portwell Park under clear skies.",
+   "source": "Demo commentary (sample text)",
+   "event_id": null,
+   "retracted": false
+  }
+ ],
+ "audio": null,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

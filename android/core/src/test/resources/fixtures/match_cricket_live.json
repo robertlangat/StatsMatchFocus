@@ -1,0 +1,210 @@
+{
+ "id": "demo-ck-live-1",
+ "sport": "cricket",
+ "competition_id": "demo-ck-series",
+ "competition_name": "Savannah T20 Series (Demo)",
+ "status": "live",
+ "status_text": "Live",
+ "status_detail": null,
+ "start_time": "2026-12-06T09:20:00Z",
+ "original_start_time": null,
+ "clock": "Ov 16.2",
+ "period_label": "2nd innings",
+ "situation": "Kingfishers need 46 runs from 22 balls",
+ "home": {
+  "id": "demo-ck-hll",
+  "name": "Highland Lions",
+  "short": "HLL"
+ },
+ "away": {
+  "id": "demo-ck-lkf",
+  "name": "Lakeside Kingfishers",
+  "short": "LKF"
+ },
+ "score": {
+  "home": 172,
+  "away": 127
+ },
+ "period_scores": [
+  {
+   "label": "Lions innings",
+   "home": 172,
+   "away": null,
+   "home_detail": "172/5 (20 ov)",
+   "away_detail": null
+  },
+  {
+   "label": "Kingfishers innings",
+   "home": null,
+   "away": 127,
+   "home_detail": null,
+   "away_detail": "127/4 (16.2 ov)"
+  }
+ ],
+ "venue": "Highland Oval",
+ "round": null,
+ "is_demo": true,
+ "events": [
+  {
+   "id": "demo-ck-live-1-e1",
+   "match_id": "demo-ck-live-1",
+   "type": "wicket",
+   "side": "home",
+   "period": null,
+   "clock": "Ov 4.3",
+   "sort_key": 27,
+   "player_id": null,
+   "player_name": "Mateo Uhlig",
+   "assist_player_name": null,
+   "detail": "lbw b Rahman",
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  },
+  {
+   "id": "demo-ck-live-1-e2",
+   "match_id": "demo-ck-live-1",
+   "type": "wicket",
+   "side": "away",
+   "period": null,
+   "clock": "Ov 9.5",
+   "sort_key": 59,
+   "player_id": null,
+   "player_name": "Dario Gathii",
+   "assist_player_name": null,
+   "detail": "c & b Holm",
+   "points": null,
+   "retracted": false,
+   "retraction_reason": null,
+   "revision": 1
+  }
+ ],
+ "statistics": [
+  {
+   "key": "fours",
+   "label": "Fours",
+   "home": 15,
+   "away": 10,
+   "unit": null
+  },
+  {
+   "key": "sixes",
+   "label": "Sixes",
+   "home": 7,
+   "away": 3,
+   "unit": null
+  },
+  {
+   "key": "extras",
+   "label": "Extras",
+   "home": 8,
+   "away": null,
+   "unit": null
+  },
+  {
+   "key": "run_rate",
+   "label": "Run rate",
+   "home": 8.6,
+   "away": 7.78,
+   "unit": null
+  }
+ ],
+ "lineups": null,
+ "standings": {
+  "competition_id": "demo-ck-series",
+  "rows": [
+   {
+    "position": 1,
+    "team_id": "demo-ck-rvf",
+    "team_name": "Rift Valley Falcons",
+    "played": 6,
+    "won": 5,
+    "drawn": 0,
+    "lost": 1,
+    "scored": null,
+    "conceded": null,
+    "points": 10,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 2,
+    "team_id": "demo-ck-hll",
+    "team_name": "Highland Lions",
+    "played": 5,
+    "won": 4,
+    "drawn": 0,
+    "lost": 1,
+    "scored": null,
+    "conceded": null,
+    "points": 8,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 3,
+    "team_id": "demo-ck-lkf",
+    "team_name": "Lakeside Kingfishers",
+    "played": 5,
+    "won": 2,
+    "drawn": 1,
+    "lost": 2,
+    "scored": null,
+    "conceded": null,
+    "points": 5,
+    "form": null,
+    "group": null
+   },
+   {
+    "position": 4,
+    "team_id": "demo-ck-cmr",
+    "team_name": "Coast Mariners",
+    "played": 6,
+    "won": 0,
+    "drawn": 1,
+    "lost": 5,
+    "scored": null,
+    "conceded": null,
+    "points": 1,
+    "form": null,
+    "group": null
+   }
+  ],
+  "updated_at": "2026-12-06T11:50:00Z",
+  "live": true,
+  "highlight_team_ids": [
+   "demo-ck-hll",
+   "demo-ck-lkf"
+  ],
+  "freshness": {
+   "last_updated": "2026-12-06T11:50:00Z",
+   "stale": false,
+   "reason": null
+  }
+ },
+ "highlights": [],
+ "audio": null,
+ "commentary_available": true,
+ "features": {
+  "fixtures": "available",
+  "live_scores": "available",
+  "events": "available",
+  "statistics": "available",
+  "standings": "available",
+  "leaders": "available",
+  "squads": "available",
+  "player_stats": "available",
+  "news": "available",
+  "lineups": "unavailable",
+  "commentary": "unavailable",
+  "highlights": "unavailable",
+  "webhooks": "available"
+ },
+ "detail_unavailable_reason": null,
+ "freshness": {
+  "last_updated": "2026-12-06T11:50:00Z",
+  "stale": false,
+  "reason": null
+ }
+}

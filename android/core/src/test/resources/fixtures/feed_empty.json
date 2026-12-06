@@ -1,0 +1,238 @@
+{
+ "personalized": false,
+ "items": [
+  {
+   "id": "demo-news-n1",
+   "title": "Portwell City v Northbridge Rovers: what to watch",
+   "summary": "Northbridge arrive top of the table; Portwell have won four straight at home.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n1",
+   "published_at": "2026-12-06T06:50:00Z",
+   "kind": "preview",
+   "team_ids": [
+    "demo-fb-pwc",
+    "demo-fb-nbr"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n6",
+   "title": "Volts v Kites: a rebounding battle",
+   "summary": "Both sides rank in the top two for offensive rebounds.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n6",
+   "published_at": "2026-12-06T05:50:00Z",
+   "kind": "preview",
+   "team_ids": [
+    "demo-bb-upv",
+    "demo-bb-hbk"
+   ],
+   "competition_ids": [
+    "demo-bb-league"
+   ],
+   "sport": "basketball",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n5",
+   "title": "Lumberjacks quarterback cleared to play",
+   "summary": "Timber Bay expect their starter back for the weekend.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n5",
+   "published_at": "2026-12-06T03:50:00Z",
+   "kind": "headline",
+   "team_ids": [
+    "demo-af-tbl"
+   ],
+   "competition_ids": [
+    "demo-af-league"
+   ],
+   "sport": "american_football",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n2",
+   "title": "Northbridge edge Eastgate in a five-card derby",
+   "summary": "A late winner settled a tense evening at Northbridge Lane.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n2",
+   "published_at": "2026-12-05T17:50:00Z",
+   "kind": "review",
+   "team_ids": [
+    "demo-fb-nbr",
+    "demo-fb-ega"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n7",
+   "title": "Lynx win in overtime as power play clicks",
+   "summary": "Two power-play goals turned the game.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n7",
+   "published_at": "2026-12-05T15:50:00Z",
+   "kind": "review",
+   "team_ids": [
+    "demo-ih-fvl"
+   ],
+   "competition_ids": [
+    "demo-ih-league"
+   ],
+   "sport": "ice_hockey",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n8",
+   "title": "Mwangi into Harbour Open semi-finals",
+   "summary": "A straight-sets win set up a meeting with Okafor.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n8",
+   "published_at": "2026-12-05T13:50:00Z",
+   "kind": "headline",
+   "team_ids": [
+    "demo-tn-amw"
+   ],
+   "competition_ids": [
+    "demo-tn-open"
+   ],
+   "sport": "tennis",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n9",
+   "title": "Falcons' death bowling is the series' best",
+   "summary": "They concede 7.9 an over from 16 to 20.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n9",
+   "published_at": "2026-12-05T09:50:00Z",
+   "kind": "analysis",
+   "team_ids": [
+    "demo-ck-rvf"
+   ],
+   "competition_ids": [
+    "demo-ck-series"
+   ],
+   "sport": "cricket",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n3",
+   "title": "Kilima United complete loan signing of young forward",
+   "summary": "The 19-year-old joins until the end of the season.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n3",
+   "published_at": "2026-12-05T05:50:00Z",
+   "kind": "transfer",
+   "team_ids": [
+    "demo-fb-kiu"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true,
+   "relevant": false
+  },
+  {
+   "id": "demo-news-n4",
+   "title": "Why Riverside's high press keeps conceding late",
+   "summary": "Riverside allow more shots after the 75th minute than any side in the division.",
+   "source_name": "StatsMatchFocus Demo Desk",
+   "url": "https://example.com/statsmatchfocus-demo/news/n4",
+   "published_at": "2026-12-04T19:50:00Z",
+   "kind": "analysis",
+   "team_ids": [
+    "demo-fb-rvt"
+   ],
+   "competition_ids": [
+    "demo-fb-league"
+   ],
+   "sport": "football",
+   "is_demo": true,
+   "relevant": false
+  }
+ ],
+ "suggestions": {
+  "competitions": [
+   {
+    "id": "demo-fb-league",
+    "sport": "football",
+    "name": "Coastal Premier Division (Demo)",
+    "country": "Demo Republic",
+    "kind": "league",
+    "season": "2026/27",
+    "is_demo": true
+   },
+   {
+    "id": "demo-fb-cup",
+    "sport": "football",
+    "name": "Lakeside Challenge Cup (Demo)",
+    "country": "Demo Republic",
+    "kind": "cup",
+    "season": "2026/27",
+    "is_demo": true
+   },
+   {
+    "id": "demo-af-league",
+    "sport": "american_football",
+    "name": "Northern Gridiron League (Demo)",
+    "country": "Demo Republic",
+    "kind": "league",
+    "season": "2026",
+    "is_demo": true
+   },
+   {
+    "id": "demo-bb-league",
+    "sport": "basketball",
+    "name": "Metro Hoops League (Demo)",
+    "country": "Demo Republic",
+    "kind": "league",
+    "season": "2026/27",
+    "is_demo": true
+   },
+   {
+    "id": "demo-ih-league",
+    "sport": "ice_hockey",
+    "name": "Glacier Hockey League (Demo)",
+    "country": "Demo Republic",
+    "kind": "league",
+    "season": "2026/27",
+    "is_demo": true
+   },
+   {
+    "id": "demo-tn-open",
+    "sport": "tennis",
+    "name": "Harbour Open (Demo)",
+    "country": "Demo Republic",
+    "kind": "tour",
+    "season": "2026",
+    "is_demo": true
+   },
+   {
+    "id": "demo-ck-series",
+    "sport": "cricket",
+    "name": "Savannah T20 Series (Demo)",
+    "country": "Demo Republic",
+    "kind": "league",
+    "season": "2026/27",
+    "is_demo": true
+   }
+  ]
+ },
+ "demo": true
+}

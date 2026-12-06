@@ -1,0 +1,19 @@
+{
+  "_comment": "Competitions polled in production with PROVIDER=api_sports. provider_id values are API-Sports league ids taken from its documentation; confirm each with GET /leagues on your own key before launch (docs/PROVIDERS.md). Set enabled=false to drop a competition and save quota. season: auto-eu (Aug-May), auto-nfl (Sep-Feb), auto-split (basketball 'YYYY-YYYY'), calendar, or an explicit year.",
+  "provider": "api_sports",
+  "competitions": [
+    {"id": "as-fb-39",  "sport": "football", "provider_id": 39,  "name": "Premier League",        "country": "England",     "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-45",  "sport": "football", "provider_id": 45,  "name": "FA Cup",                "country": "England",     "kind": "cup",    "season": "auto-eu"},
+    {"id": "as-fb-2",   "sport": "football", "provider_id": 2,   "name": "UEFA Champions League", "country": "World",       "kind": "cup",    "season": "auto-eu", "has_table": true},
+    {"id": "as-fb-140", "sport": "football", "provider_id": 140, "name": "LaLiga",                "country": "Spain",       "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-78",  "sport": "football", "provider_id": 78,  "name": "Bundesliga",            "country": "Germany",     "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-135", "sport": "football", "provider_id": 135, "name": "Serie A",               "country": "Italy",       "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-94",  "sport": "football", "provider_id": 94,  "name": "Primeira Liga",         "country": "Portugal",    "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-88",  "sport": "football", "provider_id": 88,  "name": "Eredivisie",            "country": "Netherlands", "kind": "league", "season": "auto-eu"},
+    {"id": "as-fb-1",   "sport": "football", "provider_id": 1,   "name": "FIFA World Cup",        "country": "World",       "kind": "international", "season": 2026, "enabled": false},
+    {"id": "as-fb-6",   "sport": "football", "provider_id": 6,   "name": "Africa Cup of Nations", "country": "World",       "kind": "international", "season": "calendar", "enabled": false},
+    {"id": "as-af-1",   "sport": "american_football", "provider_id": 1,  "name": "NFL",   "country": "USA",    "kind": "league", "season": "auto-nfl"},
+    {"id": "as-bb-12",  "sport": "basketball",        "provider_id": 12, "name": "NBA",   "country": "USA",    "kind": "league", "season": "auto-split"},
+    {"id": "as-ih-57",  "sport": "ice_hockey",        "provider_id": 57, "name": "NHL",   "country": "USA",    "kind": "league", "season": "auto-eu"}
+  ]
+}
